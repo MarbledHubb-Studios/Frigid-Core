@@ -1,0 +1,31 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+
+license="All Rights Reserved"
+
+issueTrackerURL="https://change.me.to.your.issue.tracker.example.invalid/"
+
+[[mods]]
+modId="frigid_core"
+version="1.0.0.0"
+displayName="Frigid: Core"
+displayURL=""
+logoFile="frigidcore_icon.png"
+credits="Marbled"
+authors="MarbledNull"
+
+description='''A mod that adds core content for the modpack, Frigid.'''
+
+[[dependencies.frigid_core]]
+    modId="forge"
+    mandatory=true
+    versionRange="${forge_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.frigid_core]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"

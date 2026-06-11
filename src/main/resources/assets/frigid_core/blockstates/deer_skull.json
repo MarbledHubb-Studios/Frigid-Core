@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "frigid_core:block/deer_skull",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "frigid_core:block/deer_skull",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "frigid_core:block/deer_skull",
+      "y": 360
+    },
+    "facing=west": {
+      "model": "frigid_core:block/deer_skull",
+      "y": 90
+    }
+  }
+}

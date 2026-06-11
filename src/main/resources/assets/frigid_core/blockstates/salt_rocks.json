@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "frigid_core:block/salt_rocks"
+    }
+  }
+}

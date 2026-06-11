@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "frigid_core:salt_rocks"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "frigid_core:blocks/salt_rocks"
+}
