@@ -35,6 +35,6 @@ public class SnowShoesItem extends ArmorItem implements IForgeItem {
 
     @Override
     public boolean canWalkOnPowderedSnow(ItemStack stack, LivingEntity wearer) {
-        return false; //stack.is(ModItems.SNOW_SHOES.get());
+        return true;
     }
 }
