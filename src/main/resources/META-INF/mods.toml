@@ -3,16 +3,16 @@ loaderVersion="${loader_version_range}"
 
 license="All Rights Reserved"
 
-issueTrackerURL="https://change.me.to.your.issue.tracker.example.invalid/"
+issueTrackerURL="https://marbledhubb.com/report-a-bug"
 
 [[mods]]
 modId="frigid_core"
 version="1.2.0.0"
 displayName="Frigid: Core"
-displayURL=""
+#displayURL=""
 logoFile="frigidcore_icon.png"
-credits="Marbled"
-authors="MarbledNull"
+credits="MarbledHubb Studios"
+authors="MarbledNull, WereF0X, Aimiwi"
 
 description='''A mod that adds core content for the modpack, Frigid.'''
 
