@@ -7,7 +7,7 @@ issueTrackerURL="https://change.me.to.your.issue.tracker.example.invalid/"
 
 [[mods]]
 modId="frigid_core"
-version="1.1.0.0"
+version="1.2.0.0"
 displayName="Frigid: Core"
 displayURL=""
 logoFile="frigidcore_icon.png"
