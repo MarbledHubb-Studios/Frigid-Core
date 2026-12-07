@@ -21,7 +21,7 @@ public class ModItems {
     public static final RegistryObject<Item> INSULATED_LEATHER_BOOTS = ITEMS.register("insulated_leather_boots", () -> new InsulatedLeatherBootsArmorItem(ModArmorMaterials.INSULATED_LEATHER, ArmorItem.Type.BOOTS, new Item.Properties()));
 
     //public static final RegistryObject<Item> SNOW_SHOES = ITEMS.register("snow_shoes", () -> new SnowShoesItem(ArmorMaterials.LEATHER, ArmorItem.Type.BOOTS, new Item.Properties(), UUID.fromString("e6c6f492-811e-4278-b9f0-19e1576ee286")));
-
+    public static final RegistryObject<Item> FUR_LINING = ITEMS.register("fur_lining", () -> new Item(new Item.Properties()));
     public static final RegistryObject<Item> SALT_ROCKS = ITEMS.register("salt_rocks", () -> new BlockItem(ModBlocks.SALT_ROCKS.get(), new Item.Properties()));
     public static final RegistryObject<Item> DEER_SKULL = ITEMS.register("deer_skull", () -> new BlockItem(ModBlocks.DEER_SKULL.get(), new Item.Properties().rarity(Rarity.UNCOMMON)));
 
